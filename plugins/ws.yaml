@@ -4,46 +4,46 @@ kind: Plugin
 metadata:
   name: ws
 spec:
-  version: v0.33.6
+  version: v0.34.0
   platforms:
     - bin: bin/kubectl-ws.exe
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.6/kubectl-ws-plugin_0.33.6_windows_arm64.tar.gz
-      sha256: 46e90a63871dcd387f3bbe423ed6e0a709130fba63df08158c5f7dd934e51f17
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-ws-plugin_0.34.0_windows_arm64.tar.gz
+      sha256: f8e6324a48075a871224145046cffa3a0e4d0a41e3ec82114d497ac30a5c2422
       selector:
         matchLabels:
           os: windows
           arch: arm64
     - bin: bin/kubectl-ws.exe
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.6/kubectl-ws-plugin_0.33.6_windows_amd64.tar.gz
-      sha256: c7f55f4a82514de9001354bb11d25e878efbe9c03865796c7868daa6cc17c6e6
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-ws-plugin_0.34.0_windows_amd64.tar.gz
+      sha256: 4aa208ced72af6c0141edadaad7ea6c53b844339ae94c61f6b02a3fac4839e4f
       selector:
         matchLabels:
           os: windows
           arch: amd64
     - bin: bin/kubectl-ws
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.6/kubectl-ws-plugin_0.33.6_linux_arm64.tar.gz
-      sha256: 53868bcb94c878f2c2d431a91c8440b1b0049a8532eb30b3fa5eedeb44115b9d
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-ws-plugin_0.34.0_linux_arm64.tar.gz
+      sha256: ffc40e1975c86a53bbb43e01ce5773b3e606944c4784917ba8aff256064f608e
       selector:
         matchLabels:
           os: linux
           arch: arm64
     - bin: bin/kubectl-ws
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.6/kubectl-ws-plugin_0.33.6_linux_amd64.tar.gz
-      sha256: 1154157f8c3a943a84409aa357013fe83e3fa118ea178620d268d4cb4199decb
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-ws-plugin_0.34.0_linux_amd64.tar.gz
+      sha256: 795ab8fb521ea85f762f5358a19377d2c0a0dc5e44875899c0c9ceede4010fa8
       selector:
         matchLabels:
           os: linux
           arch: amd64
     - bin: bin/kubectl-ws
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.6/kubectl-ws-plugin_0.33.6_darwin_arm64.tar.gz
-      sha256: e6df9f705e13d5d2adc617e62f92438a038274bebba238a41210db4850a4adac
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-ws-plugin_0.34.0_darwin_arm64.tar.gz
+      sha256: c9ab126f190ac3b06f028468a99e5fc66fbd974e82b27f8eb9c125141ee1d7e8
       selector:
         matchLabels:
           os: darwin
           arch: arm64
     - bin: bin/kubectl-ws
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.6/kubectl-ws-plugin_0.33.6_darwin_amd64.tar.gz
-      sha256: 90f672ac3f6dd1f08460080fb755278ee2bfc1571d48e4a138850666bc9c02bc
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-ws-plugin_0.34.0_darwin_amd64.tar.gz
+      sha256: b9f0719078ffc8e703489f43eb98d27cafec2bae7fbfa3058d242a4d222982ba
       selector:
         matchLabels:
           os: darwin
