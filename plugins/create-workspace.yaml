@@ -4,46 +4,46 @@ kind: Plugin
 metadata:
   name: create-workspace
 spec:
-  version: v0.34.0
+  version: v0.33.7
   platforms:
     - bin: bin/kubectl-create-workspace.exe
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-create-workspace-plugin_0.34.0_windows_arm64.tar.gz
-      sha256: 53c8cc17c26ac795557f27431f88e05fc389aa0188bb438bd3a974a26fef3b6b
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.7/kubectl-create-workspace-plugin_0.33.7_windows_arm64.tar.gz
+      sha256: 92428e20aa333afb6d57a1ef1f1fac674e7cb7d4c7fb1fadec2a2dea9d50c714
       selector:
         matchLabels:
           os: windows
           arch: arm64
     - bin: bin/kubectl-create-workspace.exe
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-create-workspace-plugin_0.34.0_windows_amd64.tar.gz
-      sha256: 846b2b2451c462c0cbd7fe324a6fb7ba89ae37ade8a38a3b0746447fc866f80a
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.7/kubectl-create-workspace-plugin_0.33.7_windows_amd64.tar.gz
+      sha256: b10a3b7ec5daf6c3587b15fdf2242de28ad56751272150b65da5d875a9d7b583
       selector:
         matchLabels:
           os: windows
           arch: amd64
     - bin: bin/kubectl-create-workspace
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-create-workspace-plugin_0.34.0_linux_arm64.tar.gz
-      sha256: c0c5d94dbcd0835b9bc935b0d2358abf9f3833aba498ff86220c391bdf8f929a
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.7/kubectl-create-workspace-plugin_0.33.7_linux_arm64.tar.gz
+      sha256: 0d4bbbebd1ce157bc8e93216c31439a878d0c961c3db7cc1ec916da64bb22264
       selector:
         matchLabels:
           os: linux
           arch: arm64
     - bin: bin/kubectl-create-workspace
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-create-workspace-plugin_0.34.0_linux_amd64.tar.gz
-      sha256: 4ccafbc802457bdc8f7420e16f7b3eb7aa449d1903a5f21267da74116562fc48
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.7/kubectl-create-workspace-plugin_0.33.7_linux_amd64.tar.gz
+      sha256: cebeca0d05c121fed40496beaee646f5d623f34cd81ebaf0c73a48eddf64cb26
       selector:
         matchLabels:
           os: linux
           arch: amd64
     - bin: bin/kubectl-create-workspace
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-create-workspace-plugin_0.34.0_darwin_arm64.tar.gz
-      sha256: 60b138019da7f20d2fadbfb623b079db7e862f958f3dbb55f2dcb68516f6609d
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.7/kubectl-create-workspace-plugin_0.33.7_darwin_arm64.tar.gz
+      sha256: 219b8b9b361c02bb2ab4a0bae57b204ee0e04aae94913ed4f32b6b92bd8177d2
       selector:
         matchLabels:
           os: darwin
           arch: arm64
     - bin: bin/kubectl-create-workspace
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.0/kubectl-create-workspace-plugin_0.34.0_darwin_amd64.tar.gz
-      sha256: 6038e8b5d957c412e9154c64983b810a727d5db6437ffa7270f2340243c07307
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.7/kubectl-create-workspace-plugin_0.33.7_darwin_amd64.tar.gz
+      sha256: c5dad38ab9fdb98aad2b15ccff5fb20ebde53a604a22a794489824d566e1a108
       selector:
         matchLabels:
           os: darwin
