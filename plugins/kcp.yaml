@@ -4,46 +4,46 @@ kind: Plugin
 metadata:
   name: kcp
 spec:
-  version: v0.34.1
+  version: v0.33.8
   platforms:
     - bin: bin/kubectl-kcp.exe
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.1/kubectl-kcp-plugin_0.34.1_windows_arm64.tar.gz
-      sha256: dfd833cae28403b7d9aa8e8056e9d2561a85d6bbf01b81415b245fb18bec6f7c
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.8/kubectl-kcp-plugin_0.33.8_windows_arm64.tar.gz
+      sha256: 5c6af40156e81751f407938f1fa4b217db3c3f2e309e78a977e817ca0dc5b71e
       selector:
         matchLabels:
           os: windows
           arch: arm64
     - bin: bin/kubectl-kcp.exe
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.1/kubectl-kcp-plugin_0.34.1_windows_amd64.tar.gz
-      sha256: d8a2e29c01842a083a6f2217a088363b76b1cac96983f382b4815d558eea1635
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.8/kubectl-kcp-plugin_0.33.8_windows_amd64.tar.gz
+      sha256: 37d74ddf0e1e7a9c2bc7a2994bf367a232f88d62028b964d86134cd646afb6cc
       selector:
         matchLabels:
           os: windows
           arch: amd64
     - bin: bin/kubectl-kcp
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.1/kubectl-kcp-plugin_0.34.1_linux_arm64.tar.gz
-      sha256: c83c6a0cd6f9104671b4d9c0721ec67ef25c688ece009daa2c078821444e17a2
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.8/kubectl-kcp-plugin_0.33.8_linux_arm64.tar.gz
+      sha256: fa316adaf9018d3371a7b93a53ea4d60b6eb34f0edb492082b5f0d555848823e
       selector:
         matchLabels:
           os: linux
           arch: arm64
     - bin: bin/kubectl-kcp
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.1/kubectl-kcp-plugin_0.34.1_linux_amd64.tar.gz
-      sha256: 61d9744583a2f48bd4e75d81c21035f07b36c3c493fbd7346b9346aa00ad3172
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.8/kubectl-kcp-plugin_0.33.8_linux_amd64.tar.gz
+      sha256: 0e6a031afd57c6024943e8a2f3a58f94f1910ff6929b3d7868ac023c6e63e35a
       selector:
         matchLabels:
           os: linux
           arch: amd64
     - bin: bin/kubectl-kcp
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.1/kubectl-kcp-plugin_0.34.1_darwin_arm64.tar.gz
-      sha256: 45e767a5388b2812056c3c1a0d32921564e4e0d9aa46f92023e8d3bbd01d4fc6
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.8/kubectl-kcp-plugin_0.33.8_darwin_arm64.tar.gz
+      sha256: 516263a1ed087c6d8c874dfe77b65fe0399ae9f6584238096f17fc4dafd5f444
       selector:
         matchLabels:
           os: darwin
           arch: arm64
     - bin: bin/kubectl-kcp
-      uri: https://github.com/kcp-dev/kcp/releases/download/v0.34.1/kubectl-kcp-plugin_0.34.1_darwin_amd64.tar.gz
-      sha256: 215ad6d9aa40b6bebcdd6d991b79d1dc0f2c24cb5328ea1466846e0f73336f7a
+      uri: https://github.com/kcp-dev/kcp/releases/download/v0.33.8/kubectl-kcp-plugin_0.33.8_darwin_amd64.tar.gz
+      sha256: aa386c09bb90f89345a80281436539c4df498b9ed25f96a8d0ab8b65b69564be
       selector:
         matchLabels:
           os: darwin
